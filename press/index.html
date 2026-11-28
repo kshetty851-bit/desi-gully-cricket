@@ -33,6 +33,14 @@ ul { padding-left: 20px; } li { margin: 4px 0; }
 .note { color: var(--muted); font-size: 14px; }
 a { color: var(--green); }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
+@media print {
+  body { background: #fff; } main { padding: 0; }
+  .video { display: none; } .video-print { display: block !important; }
+  .grid { grid-template-columns: repeat(3, 1fr); } figure { break-inside: avoid; }
+  h2 { break-after: avoid; } .btn { box-shadow: none; }
+  .gifurl { display: block !important; }
+}
+.gifurl, .video-print { display: none; font-size: 12px; word-break: break-all; }
 </style>
 </head>
 <body>
@@ -53,6 +61,7 @@ footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
   <a class="btn" href="https://kshetty851-bit.github.io/desi-gully-cricket/">Play in the browser (works on iPhone)</a>
   <a class="btn" href="https://youtu.be/Mk3uTkCSIxc">Watch the trailer</a>
 </div>
+<div class="btns"><a class="btn" href="desi-gully-cricket-press-kit.pdf" download>⬇ Press kit PDF</a><a class="btn" href="desi-gully-cricket-press-assets.zip" download>⬇ All images & GIFs (ZIP)</a></div>
 
 <h2>Fact sheet</h2>
 <div class="facts">
@@ -78,15 +87,16 @@ footer { margin-top: 48px; color: var(--muted); font-size: 14px; }
 
 <h2>Trailer</h2>
 <div class="video"><iframe src="https://www.youtube-nocookie.com/embed/Mk3uTkCSIxc" title="Desi Gully Cricket trailer" allow="encrypted-media; picture-in-picture" allowfullscreen loading="lazy"></iframe></div>
+<p class="video-print">Trailer: <a href="https://youtu.be/Mk3uTkCSIxc">https://youtu.be/Mk3uTkCSIxc</a></p>
 <p class="note">Also: <a href="https://youtube.com/shorts/515To7Q72Xs">1-minute gameplay reel</a> · <a href="https://youtube.com/shorts/NOIRSG0g9JY">30 s Short</a></p>
 
 <h2>GIFs</h2>
 <div class="grid">
-  <figure><a href="gifs/window-smash.gif"><img src="gifs/window-smash.gif" alt="A six smashes a window" loading="lazy"></a><figcaption>Window smash</figcaption></figure>
-  <figure><a href="gifs/grandpa-chase.gif"><img src="gifs/grandpa-chase.gif" alt="Grandpa is hit and chases the kids" loading="lazy"></a><figcaption>Grandpa chase</figcaption></figure>
-  <figure><a href="gifs/cow-on-pitch.gif"><img src="gifs/cow-on-pitch.gif" alt="A cow sits on the pitch" loading="lazy"></a><figcaption>Cow on the pitch</figcaption></figure>
-  <figure><a href="gifs/six-over-wall.gif"><img src="gifs/six-over-wall.gif" alt="A six over the wall" loading="lazy"></a><figcaption>Over the wall = six</figcaption></figure>
-  <figure><a href="gifs/fahhh-wicket.gif"><img src="gifs/fahhh-wicket.gif" alt="Bowled! FAHHH" loading="lazy"></a><figcaption>FAHHH wicket</figcaption></figure>
+  <figure><a href="gifs/window-smash.gif"><img src="gifs/window-smash.gif" alt="A six smashes a window" loading="lazy"></a><figcaption>Window smash<a class="gifurl" href="https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/window-smash.gif">▶ animated: https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/window-smash.gif</a></figcaption></figure>
+  <figure><a href="gifs/grandpa-chase.gif"><img src="gifs/grandpa-chase.gif" alt="Grandpa is hit and chases the kids" loading="lazy"></a><figcaption>Grandpa chase<a class="gifurl" href="https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/grandpa-chase.gif">▶ animated: https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/grandpa-chase.gif</a></figcaption></figure>
+  <figure><a href="gifs/cow-on-pitch.gif"><img src="gifs/cow-on-pitch.gif" alt="A cow sits on the pitch" loading="lazy"></a><figcaption>Cow on the pitch<a class="gifurl" href="https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/cow-on-pitch.gif">▶ animated: https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/cow-on-pitch.gif</a></figcaption></figure>
+  <figure><a href="gifs/six-over-wall.gif"><img src="gifs/six-over-wall.gif" alt="A six over the wall" loading="lazy"></a><figcaption>Over the wall = six<a class="gifurl" href="https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/six-over-wall.gif">▶ animated: https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/six-over-wall.gif</a></figcaption></figure>
+  <figure><a href="gifs/fahhh-wicket.gif"><img src="gifs/fahhh-wicket.gif" alt="Bowled! FAHHH" loading="lazy"></a><figcaption>FAHHH wicket<a class="gifurl" href="https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/fahhh-wicket.gif">▶ animated: https://kshetty851-bit.github.io/desi-gully-cricket/press/gifs/fahhh-wicket.gif</a></figcaption></figure>
 </div>
 
 <h2>Screenshots</h2>
